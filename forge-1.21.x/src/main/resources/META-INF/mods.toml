@@ -1,0 +1,12 @@
+modLoader="javafml"
+loaderVersion="[51,)"
+license="MIT"
+
+[[mods]]
+modId="shouldercheck"
+version="1.0.0"
+displayName="Shoulder Check"
+authors="Miggo65"
+description='''
+Hold a key to quickly look behind you and release to restore your previous perspective.
+'''
