@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "shouldercheck",
+  "version": "1.0.0",
+  "name": "Shoulder Check",
+  "description": "Hold a key to quickly look behind you and release to restore your previous perspective.",
+  "authors": [
+    "Miggo65"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.miggo.shouldercheck.ShoulderCheckClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.x",
+    "fabric-api": "*"
+  }
+}

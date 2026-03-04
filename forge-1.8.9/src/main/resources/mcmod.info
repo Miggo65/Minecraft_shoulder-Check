@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "shouldercheck",
+    "name": "Shoulder Check",
+    "description": "Hold a key to quickly look behind you and release to restore your previous perspective.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Miggo65"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
